@@ -2,6 +2,12 @@
 
 Jetson **Orin Nano** + **RPLIDAR S2L** based AMR platform with SLAM, A\* navigation, MCU firmware, web UI, power system, and CAD/PCB assets. Built for indoor logistics and research.
 
+<div align="center">
+ 
+![](AMR.PNG)
+
+</div>
+
 > ⚠️ Operate only in controlled indoor environments after a proper risk assessment and follow the startup/operation procedures. See the User Manual for intended use and safety guidance.&#x20;
 
 ---
@@ -28,12 +34,6 @@ Jetson **Orin Nano** + **RPLIDAR S2L** based AMR platform with SLAM, A\* navigat
 ---
 
 ## Features
-
-<div align="center">
- 
-![](AMR.png)
-
-</div>
 
 * **360° LiDAR SLAM** with ICP scan matching, EKF sensor fusion, loop-closure & map refinement. ([GitHub][1])&#x20;
 * **A\*** path planning + differential-drive motion control with smooth acceleration profiles. ([GitHub][1]) ([GitHub][3])
