@@ -29,7 +29,11 @@ Jetson **Orin Nano** + **RPLIDAR S2L** based AMR platform with SLAM, A\* navigat
 
 ## Features
 
-Image slot (live map): ui-live-map.png
+<div align="center">
+ 
+![](AMR.png)
+
+</div>
 
 * **360° LiDAR SLAM** with ICP scan matching, EKF sensor fusion, loop-closure & map refinement. ([GitHub][1])&#x20;
 * **A\*** path planning + differential-drive motion control with smooth acceleration profiles. ([GitHub][1]) ([GitHub][3])
